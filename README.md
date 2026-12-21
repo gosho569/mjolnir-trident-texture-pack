@@ -13,7 +13,7 @@ A resource pack that turns the trident into Thor's hammer (Mjölnir).
 
 ## Installation
 
-1. Download [`Mjolnir_Trident_26.3v1.1.zip`](Mjolnir_Trident_26.3v1.1.zip).
+1. Download [`Mjolnir_Trident_26.3v1.2.zip`](Mjolnir_Trident_26.3v1.2.zip).
 2. Put it in `.minecraft/resourcepacks` and enable it at the top of Options → Resource Packs.
 3. To keep stuck tridents from disappearing in a world, also put the same zip in `.minecraft/saves/<world>/datapacks`.
 
