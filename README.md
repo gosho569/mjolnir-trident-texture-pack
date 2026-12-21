@@ -1,27 +1,23 @@
 # Mjolnir Trident — Minecraft Java 26.3
 
-Ресурс пак, с който тризъбецът става чука на Тор (Мьолнир).
+A resource pack that turns the trident into Thor's hammer (Mjölnir).
 
-![Чукове, забити в земята](preview.png)
+![Hammers stuck in the ground](preview.png)
 
-## Какво прави
+## Features
 
-- В ръката и в инвентара тризъбецът е чук.
-- Хвърленият и забитият в земята тризъбец също е чук.
-- Собствени звуци при хвърляне, летене с Riptide, удар, падане на земята и връщане с Loyalty.
-- Същият zip е и data pack: сложен в папката `datapacks` на свят, забитите тризъбци в този свят не изчезват след минута. Тризъбците на Drowned си изчезват, както в играта.
+- The trident is a hammer in your hand and in the inventory.
+- A thrown trident, and one stuck in the ground, is a hammer too.
+- Its own sounds for throwing, Riptide flight, hitting, landing and returning with Loyalty.
+- The same zip is also a data pack: put it in a world's `datapacks` folder and tridents stuck in that world no longer disappear after a minute. Tridents thrown by Drowned still disappear, as in the vanilla game.
 
-## Инсталиране
+## Installation
 
-1. Изтегли [`Mjolnir_Trident_26.3v1.1.zip`](Mjolnir_Trident_26.3v1.1.zip).
-2. Сложи го в `.minecraft/resourcepacks` и го включи в Options → Resource Packs най-отгоре.
-3. Ако искаш забитите тризъбци да не изчезват в даден свят, сложи същия zip и в `.minecraft/saves/<свят>/datapacks`.
+1. Download [`Mjolnir_Trident_26.3v1.1.zip`](Mjolnir_Trident_26.3v1.1.zip).
+2. Put it in `.minecraft/resourcepacks` and enable it at the top of Options → Resource Packs.
+3. To keep stuck tridents from disappearing in a world, also put the same zip in `.minecraft/saves/<world>/datapacks`.
 
-## Бележки
+## Notes
 
-- Хвърленият чук се рисува със собствен шейдър на пака. С включен Iris shader pack хвърленият тризъбец остава с формата на тризъбец.
-- На сървър data pack частта работи само ако собственикът на сървъра я сложи.
-
-## English
-
-A resource pack for Minecraft Java 26.3 that turns the trident into Thor's hammer (Mjölnir): in hand, thrown and stuck in the ground, with its own sounds. The same zip is also a data pack: put it in a world's `datapacks` folder and stuck tridents in that world no longer despawn (except the Drowned's). Install by putting the zip in `.minecraft/resourcepacks` and moving it to the top in Options → Resource Packs.
+- The thrown hammer is drawn by the pack's own shader. With an Iris shader pack enabled, a thrown trident keeps the trident's shape.
+- On a server, the data pack part only works if the server owner installs it.
