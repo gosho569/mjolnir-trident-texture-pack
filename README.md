@@ -1,4 +1,4 @@
-# Mjolnir Trident — Minecraft Java 26.3
+# Mjolnir Trident — Minecraft Java 26.3+
 
 A resource pack that turns the trident into Thor's hammer (Mjölnir).
 
