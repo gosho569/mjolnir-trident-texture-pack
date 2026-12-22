@@ -1,4 +1,4 @@
-# Mjolnir Trident — Minecraft Java 26.3+
+# Mjolnir Trident — Minecraft Java 26.3
 
 A resource pack that turns the trident into Thor's hammer (Mjölnir).
 
@@ -18,6 +18,10 @@ A resource pack that turns the trident into Thor's hammer (Mjölnir).
    - [`Mjolnir_Trident_26.3v1.2_vanilla_sounds.zip`](Mjolnir_Trident_26.3v1.2_vanilla_sounds.zip): the same hammer, but the trident keeps the game's own sounds.
 2. Put it in `.minecraft/resourcepacks` and enable it at the top of Options → Resource Packs.
 3. To keep stuck tridents from disappearing in a world, also put the same zip in `.minecraft/saves/<world>/datapacks`.
+
+## Mace
+
+[`Mjolnir_Mace_26.3v1.0.zip`](Mjolnir_Mace_26.3v1.0.zip) is a separate resource pack that turns the mace into the same hammer. Only the look changes: the mace keeps the game's own sounds. Put it in `.minecraft/resourcepacks` and enable it in Options → Resource Packs. It works on its own or together with either trident zip.
 
 ## Notes
 
