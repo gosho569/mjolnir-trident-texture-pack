@@ -2,8 +2,6 @@
 
 A resource pack that turns the trident into Thor's hammer (Mjölnir).
 
-![Hammers stuck in the ground](preview.png)
-
 ![The hammer in the hand, in Riptide flight, thrown, stuck in the ground and enchanted](views.png)
 
 ## Features
